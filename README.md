@@ -7,7 +7,7 @@
 Je conçois des applications web, des API et des outils — du modèle de données jusqu’à l’interface.
 
 [![GitHub](https://img.shields.io/badge/GitHub-Ga3TH-111827?style=flat-square&logo=github&logoColor=white)](https://github.com/Ga3TH)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Découvrir-2563EB?style=flat-square&logo=firefoxbrowser&logoColor=white)](https://github.com/Ga3TH/PortFolio)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Découvrir-2563EB?style=flat-square&logo=firefoxbrowser&logoColor=white)]([https://](https://ga3th.github.io/))
 [![Disponible](https://img.shields.io/badge/Stage%20%26%20alternance-Ouvert%20aux%20opportunités-0F766E?style=flat-square)](mailto:gaethan.prual@gmail.com)
 
 </div>
