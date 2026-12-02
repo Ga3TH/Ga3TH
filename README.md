@@ -60,13 +60,11 @@ API de réservation d'hôtels.
 <td width="33%" valign="top">
 
 ### 🏷️ [Otelo](https://github.com/Ga3TH/otelo)
-Description à compléter.
+🚧 Projet en cours de construction.
 
-- Fonctionnalité 1
-- Fonctionnalité 2
-- Fonctionnalité 3
+Plus de détails bientôt.
 
-<img src="https://img.shields.io/badge/À%20compléter-6B7280?style=flat-square"/>
+<img src="https://img.shields.io/badge/Statut-En%20cours%20de%20construction-F59E0B?style=flat-square"/>
 
 </td>
 </tr>
@@ -116,10 +114,12 @@ Casino en ligne virtuel 100 % gratuit, avec une monnaie fictive, sans dépôt ni
 </td>
 <td width="33%" valign="top">
 
-### 📚 [StackR](https://github.com/Ga3TH/StackR)
-Description à compléter.
+### 📦 [StackR](https://github.com/Ga3TH/StackR)
+Environnement de développement local tout-en-un, dans l'esprit de XAMPP et Laragon : un seul outil pour lancer son serveur web, PHP et sa base de données.
 
-<img src="https://img.shields.io/badge/À%20compléter-6B7280?style=flat-square"/>
+<img src="https://img.shields.io/badge/Apache-D22128?style=flat-square&logo=apache&logoColor=white"/>
+<img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white"/>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
 
 </td>
 <td width="33%" valign="top">
