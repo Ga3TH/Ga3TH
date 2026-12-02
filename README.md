@@ -1,107 +1,168 @@
 <div align="center">
 
-# Gaéthan Prual
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,100:0F766E&height=180&section=header&text=Gaéthan%20Prual&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Étudiant%20développeur%20·%20BTS%20SIO%20SLAM&descAlignY=58&descSize=16" width="100%"/>
 
-### Étudiant développeur · BTS SIO, option SLAM
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=800&color=2563EB&center=true&vCenter=true&width=520&lines=Applications+web+%26+API;Du+mod%C3%A8le+de+donn%C3%A9es+%C3%A0+l'interface;En+recherche+de+stage+%2F+alternance" alt="Typing SVG" />
 
-Je conçois des applications web, des API et des outils, du modèle de données jusqu'à l'interface.
+<br>
 
-[![GitHub](https://img.shields.io/badge/GitHub-Ga3TH-111827?style=flat-square&logo=github&logoColor=white)](https://github.com/Ga3TH)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Découvrir-2563EB?style=flat-square&logo=firefoxbrowser&logoColor=white)](https://ga3th.github.io/)
-[![Disponible](https://img.shields.io/badge/Stage%20%26%20alternance-Ouvert%20aux%20opportunités-0F766E?style=flat-square)](mailto:gaethan.prual@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Ga3TH-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ga3TH)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Découvrir-2563EB?style=for-the-badge&logo=firefoxbrowser&logoColor=white)](https://ga3th.github.io/)
+[![Mail](https://img.shields.io/badge/Me%20contacter-Mail-0F766E?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gaethan.prual@gmail.com)
 
 </div>
 
 ---
 
-## À propos
+## 👋 À propos
 
-Étudiant en 2e année de **BTS Services Informatiques aux Organisations, option SLAM**, au lycée Rabelais à Saint-Brieuc. Ce qui me plaît, c'est de partir d'un besoin, de concevoir les données et de construire une solution complète, du serveur à l'interface.
+Étudiant en 2e année de **BTS SIO, option SLAM**, au lycée Rabelais à Saint-Brieuc. Ce qui me plaît, c'est de partir d'un besoin, de concevoir les données et de construire une solution complète, du serveur jusqu'à l'interface.
 
-Pendant mon stage chez **Pièces Auto Plus**, un vendeur de pièces automobiles, j'ai travaillé sur une boutique **WooCommerce** avec un système de compatibilité des pièces selon le véhicule.
-
-Je recherche un **stage ou une alternance en développement**.
+- 🎓 BTS SIO SLAM, 2e année
+- 🔧 Stage chez **Pièces Auto Plus** : boutique WooCommerce
+- 📍 Saint-Brieuc, Bretagne
+- 🔎 **Ouvert aux stages et à l'alternance en développement**
 
 ---
 
-## Projets en formation
+## 🎓 Projets scolaires
+
+<table>
+<tr>
+<td width="33%" valign="top">
 
 ### 🚢 [Atlantik](https://github.com/Ga3TH/web-Atlantik)
-Application web de réservation de traversées maritimes.
-- Affichage des liaisons, des traversées et des grilles tarifaires
-- Réservation avec contrôle des places disponibles
-- Authentification par session et gestion du compte client
-- Base de données MySQL reliée au framework
+Réservation de traversées maritimes.
 
-`PHP` · `CodeIgniter 4` · `MySQL`
+- Grilles tarifaires et traversées
+- Réservation avec contrôle des places
+- Authentification et compte client
+
+<img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white"/>
+<img src="https://img.shields.io/badge/CodeIgniter%204-EF4223?style=flat-square&logo=codeigniter&logoColor=white"/>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
+
+</td>
+<td width="33%" valign="top">
 
 ### 🏨 [Finder](https://github.com/Ga3TH/projet-finder)
-API de réservation d'hôtels et de chambres, développée par sprints.
-- Modélisation des données avec Prisma (hôtels, chambres, comptes, réservations)
-- Migrations et jeu de données de départ (seed)
-- Routes d'API pour consulter et réserver
+API de réservation d'hôtels.
 
-`Node.js` · `Prisma` · `MySQL`
+- Schéma Prisma : hôtels, chambres, comptes, réservations
+- Migrations et seed
+- Développement par sprints
+
+<img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white"/>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
+
+</td>
+<td width="33%" valign="top">
+
+### 🏷️ [Otelo](https://github.com/Ga3TH/otelo)
+Description à compléter.
+
+- Fonctionnalité 1
+- Fonctionnalité 2
+- Fonctionnalité 3
+
+<img src="https://img.shields.io/badge/À%20compléter-6B7280?style=flat-square"/>
+
+</td>
+</tr>
+</table>
 
 ---
 
-## Expérience en stage
+## 💼 Expérience en stage
 
-### 🔧 Pièces Auto Plus — boutique en ligne
+<table>
+<tr>
+<td valign="top">
+
+### 🔧 Pièces Auto Plus : boutique en ligne
 Boutique de pièces automobiles sous WordPress / WooCommerce.
+
 - Filtre de compatibilité des pièces selon le véhicule
-- Recherche par plaque d'immatriculation ou numéro VIN, avec listes déroulantes en cascade
-- Petite API Node.js / Express reliée à la boutique
-- Code PHP sur mesure (formulaire d'inscription, personnalisations WooCommerce)
+- Recherche par plaque ou VIN avec listes déroulantes en cascade
+- API Node.js / Express reliée à la boutique
+- Code PHP sur mesure pour WooCommerce
 
-`WordPress` · `WooCommerce` · `PHP` · `Node.js` · `MySQL`
+<img src="https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white"/>
+<img src="https://img.shields.io/badge/WooCommerce-96588A?style=flat-square&logo=woocommerce&logoColor=white"/>
+<img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white"/>
+<img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
 
----
-
-## Projets personnels
-
-| Projet | Description | Technologies |
-|:--|:--|:--|
-| [**Ace High**](https://github.com/Ga3TH/AceHigh) | Casino en ligne virtuel 100 % gratuit, avec une monnaie fictive, sans dépôt ni gains réels | `HTML` · `CSS` · `JavaScript` |
-| [**Log Watch**](https://github.com/Ga3TH/projet-logwatch) | Outil de surveillance de fichiers journaux | `Python` |
-| [**Portfolio**](https://github.com/Ga3TH/PortFolio) | Présentation de mon parcours et de mes réalisations | `HTML` · `CSS` |
+</td>
+</tr>
+</table>
 
 ---
 
-## Compétences techniques
+## 🚀 Projets personnels
 
-**Langages & frameworks**<br>
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![CodeIgniter](https://img.shields.io/badge/CodeIgniter%204-EF4223?style=flat-square&logo=codeigniter&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=222222)
-![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin%20(en%20cours)-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+<table>
+<tr>
+<td width="33%" valign="top">
 
-**Web & données**<br>
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
-![WooCommerce](https://img.shields.io/badge/WooCommerce-96588A?style=flat-square&logo=woocommerce&logoColor=white)
+### 🃏 [Ace High](https://github.com/Ga3TH/AceHigh)
+Casino en ligne virtuel 100 % gratuit, avec une monnaie fictive, sans dépôt ni gains réels.
 
-**Outils**<br>
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![XAMPP](https://img.shields.io/badge/XAMPP-FB7A24?style=flat-square&logo=xampp&logoColor=white)
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=222222"/>
+
+</td>
+<td width="33%" valign="top">
+
+### 📚 [StackR](https://github.com/Ga3TH/StackR)
+Description à compléter.
+
+<img src="https://img.shields.io/badge/À%20compléter-6B7280?style=flat-square"/>
+
+</td>
+<td width="33%" valign="top">
+
+### 🌐 [Portfolio](https://github.com/Ga3TH/PortFolio)
+Présentation de mon parcours et de mes réalisations.
+
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
+
+</td>
+</tr>
+</table>
 
 ---
 
-## Me contacter
+## 🛠️ Compétences
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=php,js,nodejs,express,python,kotlin&theme=dark" />
+<br><br>
+<img src="https://skillicons.dev/icons?i=html,css,mysql,prisma,wordpress,git,github&theme=dark" />
+
+<br><br>
+
+<img src="https://img.shields.io/badge/CodeIgniter%204-EF4223?style=flat-square&logo=codeigniter&logoColor=white"/>
+<img src="https://img.shields.io/badge/WooCommerce-96588A?style=flat-square&logo=woocommerce&logoColor=white"/>
+<img src="https://img.shields.io/badge/XAMPP-FB7A24?style=flat-square&logo=xampp&logoColor=white"/>
+<img src="https://img.shields.io/badge/Kotlin-en%20cours-7F52FF?style=flat-square&logo=kotlin&logoColor=white"/>
+
+</div>
+
+---
+
+## 📫 Me contacter
+
+<div align="center">
 
 Pour échanger au sujet d'un stage, d'une alternance ou d'un projet :
 
 **[gaethan.prual@gmail.com](mailto:gaethan.prual@gmail.com)** · [GitHub](https://github.com/Ga3TH) · [Portfolio](https://ga3th.github.io/)
 
-<div align="center">
-
-<sub>Merci de votre visite · Gaéthan Prual</sub>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F766E,100:2563EB&height=100&section=footer" width="100%"/>
 
 </div>
